@@ -1,8 +1,8 @@
 class RustConvert < Formula
   desc "Polyglot Rust migration triage, FFI-boundary analyzer, test-integrity guard, and 3-loop differential oracle"
   homepage "https://github.com/TranHoaiPhu/rust-convert"
-  url "https://registry.npmjs.org/rust-convert/-/rust-convert-1.0.0.tgz"
-  sha256 "2ba7290621803d97f5c38b0eafb9043f40b2b43c66a7e5dc20863876c6e0d910"
+  url "https://registry.npmjs.org/rust-convert/-/rust-convert-1.1.0.tgz"
+  sha256 "8a1dc547bdedc334feb2d29e60fba6d7b50da525b236ad8d2e22241776f75caf"
   license "MIT"
 
   depends_on "node"
